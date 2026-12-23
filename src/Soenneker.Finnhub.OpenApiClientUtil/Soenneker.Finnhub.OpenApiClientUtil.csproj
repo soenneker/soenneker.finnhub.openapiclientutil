@@ -16,7 +16,7 @@
         <AssemblyName>Soenneker.Finnhub.OpenApiClientUtil</AssemblyName>
         <PackageId>Soenneker.Finnhub.OpenApiClientUtil</PackageId>
         <PackageTags>finnhub openapiclientutil finance market-data openapi kiota client util singleton finnhubopenapiclientutil csharp dotnet c# .net</PackageTags>
-        <Copyright>Copyright © 2026 Jake Soenneker</Copyright>
+        <Copyright>Copyright Â© 2026 Jake Soenneker</Copyright>
         <Authors>Jake Soenneker</Authors>
         <Company>https://soenneker.com</Company>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
